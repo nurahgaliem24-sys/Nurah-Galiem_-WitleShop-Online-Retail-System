@@ -434,6 +434,7 @@ Databricks-specific note: Task 3 uses `DATEDIFF(end, start)` for days to settle,
 
 
 
-Please find Queries SQL linkbelow: 
+**Please find Queries SQL linkbelow:**
+
 
 [Queries - SQL (1).sql](https://github.com/user-attachments/files/35605168/Queries.-.SQL.1.sql)
