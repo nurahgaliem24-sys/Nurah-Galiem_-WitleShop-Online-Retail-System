@@ -352,7 +352,7 @@ The relationship between Order and Product is a many-to-many (M:N) relationship 
 The resulting ERD provides a complete database structure that satisfies the requirements given for the WitleShop Online Retail System.
 
 
-# Nurah-Galiem-SQL-Assignment
+# SQL-Assignment
 ## Swize Coffee - SQL Analysis
 
 ## Project Overview
@@ -438,3 +438,17 @@ Databricks-specific note: Task 3 uses `DATEDIFF(end, start)` for days to settle,
 
 
 [Queries - SQL (1).sql](https://github.com/user-attachments/files/35605168/Queries.-.SQL.1.sql)
+
+
+# Power BI - Project
+## Swize Coffee 
+
+## Sizwe Coffee: Commercial and Receivables Report (Power BI)
+
+Witle Plus Power BI Project, issued October 2026. One Power BI report to replace Sizwe
+Coffee’s two-day Excel pack, for Nomsa Dlamini (Financial Director) and Bongani Twala
+(National Sales Manager).
+
+Data: eight CSVs, 1 Jul 2023 to 30 Jun 2025. Financial year ends 30 June (FY24 = Jul 2023 to
+Jun 2024, FY25 = Jul 2024 to Jun 2025). Control total: Revenue and Invoiced Value both
+equal R921,000,020.82.
