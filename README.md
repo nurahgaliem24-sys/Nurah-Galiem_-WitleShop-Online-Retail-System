@@ -433,4 +433,7 @@ Databricks-specific note: Task 3 uses `DATEDIFF(end, start)` for days to settle,
 - **Rep performance.** 16 of 18 reps beat monthly target in FY2025 (Karabo van Wyk 250%, Kagiso Mkhize 250%); Sipho Steyn (98.0%) and Johan Naidoo (77.6%) fall short. Combined targets of R25.4m/month against roughly R40m actual suggest targets need resetting.
 
 
+
+Please find Queries SQL linkbelow: 
+
 [Queries - SQL (1).sql](https://github.com/user-attachments/files/35605168/Queries.-.SQL.1.sql)
